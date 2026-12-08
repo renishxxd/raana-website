@@ -1,5 +1,6 @@
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { injectSpeedInsights } from '@vercel/speed-insights';
 import Layout from './components/Layout';
 import Home from './pages/Home';
 import Shirts from './pages/Shirts';
@@ -11,6 +12,8 @@ import Catalogue from './pages/Catalogue';
 import Product from './pages/Product';
 import { Retail, Contact, NotFound } from './pages/Info';
 import './index.css';
+
+injectSpeedInsights();
 
 createRoot(document.getElementById('root')).render(
   <BrowserRouter>
