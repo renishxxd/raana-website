@@ -1,0 +1,70 @@
+import { images } from './images';
+
+// SAMPLE DATA: Replace with verified RAANA veshti/dhoti styles, dimensions, and product photography.
+export const dhotis = [
+  {
+    id: 'dhoti-01',
+    styleCode: 'RN-DH01',
+    name: 'Kalyana Zari Karai Veshti (Gold Border)',
+    description: 'Sample style: classic South Indian white veshti finished with a traditional antique gold zari karai for weddings (Kalyanam).',
+    images: [
+      images.dhotis.kalyanaZari,
+      images.dhotis.zariKaraiDetail,
+      images.dhotis.nesavuDetail,
+      images.dhotis.madiDetail,
+    ],
+    borderDesign: 'Gold Zari Karai',
+    colours: ['Vellai / Gold Zari'],
+    sizes: ['4 Mulam (Single)', '8 Mulam (Double)'],
+    category: 'dhotis',
+    isSample: true,
+  },
+  {
+    id: 'dhoti-02',
+    styleCode: 'RN-DH02',
+    name: 'Kovil Karai Traditional Veshti',
+    description: 'Sample style: crisp white traditional veshti with a classic woven border (Karai) for temple visits and daily traditional wear.',
+    images: [
+      images.dhotis.kovilKarai,
+      images.dhotis.drapeModel,
+      images.dhotis.nesavuDetail,
+    ],
+    borderDesign: 'Traditional Kovil Karai',
+    colours: ['Vellai / Maroon Karai', 'Vellai / Gold Karai'],
+    sizes: ['4 Mulam (Single)', '8 Mulam (Double)'],
+    category: 'dhotis',
+    isSample: true,
+  },
+  {
+    id: 'dhoti-03',
+    styleCode: 'RN-DH03',
+    name: 'Sandanam Pattu-Finish Veshti (Cream)',
+    description: 'Sample style: warm sandal-cream (Sandanam) traditional dhoti offering soft drape and comfort throughout the day.',
+    images: [
+      images.dhotis.sandanamPattu,
+      images.dhotis.zariKaraiDetail,
+      images.dhotis.madiDetail,
+    ],
+    borderDesign: 'Classic Kasavu & Plum Border',
+    colours: ['Sandanam / Gold', 'Sandanam / Plum'],
+    sizes: ['8 Mulam (Double)'],
+    category: 'dhotis',
+    isSample: true,
+  },
+  {
+    id: 'dhoti-04',
+    styleCode: 'RN-DH04',
+    name: 'Irattai Veshti (Double Dhoti)',
+    description: 'Sample style: traditional 8-mulam double veshti neatly folded for weddings, rituals, and formal South Indian gatherings.',
+    images: [
+      images.dhotis.irattaiSet,
+      images.dhotis.madiDetail,
+      images.dhotis.nesavuDetail,
+    ],
+    borderDesign: 'Double Border Zari Karai',
+    colours: ['Vellai / Antique Gold'],
+    sizes: ['8 Mulam (Double)'],
+    category: 'dhotis',
+    isSample: true,
+  },
+];

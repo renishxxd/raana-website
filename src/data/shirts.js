@@ -1,0 +1,70 @@
+import { images } from './images';
+
+// SAMPLE DATA: Replace with verified RAANA shirt styles, fabric specs, and product photography.
+export const shirts = [
+  {
+    id: 'shirt-01',
+    styleCode: 'RN-SH01',
+    name: 'Vellai Traditional Sattai (Pure White)',
+    description: 'Sample style: crisp pure-white South Indian men’s shirt tailored to pair with gold-border veshtis for weddings and temple visits.',
+    images: [
+      images.shirts.vellaiPattu,
+      images.shirts.collarDetail,
+      images.shirts.buttonDetail,
+      images.shirts.thuniDetail,
+    ],
+    fabric: 'Sample Paruthi Cotton Blend (editable)',
+    colours: ['Vellai (White)'],
+    sizes: ['38', '40', '42', '44'],
+    category: 'shirts',
+    isSample: true,
+  },
+  {
+    id: 'shirt-02',
+    styleCode: 'RN-SH02',
+    name: 'Sandanam Cotton Sattai (Cream)',
+    description: 'Sample style: warm sandal-cream (Sandanam) men’s traditional shirt suited for festive mornings and family functions.',
+    images: [
+      images.shirts.sandanamCotton,
+      images.shirts.kovilVizha,
+      images.shirts.collarDetail,
+      images.shirts.thuniDetail,
+    ],
+    fabric: 'Sample Soft Cotton Weave (editable)',
+    colours: ['Sandanam (Cream)', 'Ivory'],
+    sizes: ['38', '40', '42', '44'],
+    category: 'shirts',
+    isSample: true,
+  },
+  {
+    id: 'shirt-03',
+    styleCode: 'RN-SH03',
+    name: 'Arali Maroon Festive Sattai',
+    description: 'Sample style: deep plum-maroon traditional men’s shirt crafted for evening receptions and auspicious celebrations.',
+    images: [
+      images.shirts.araliMaroon,
+      images.shirts.buttonDetail,
+      images.shirts.collarDetail,
+    ],
+    fabric: 'Sample Festive Cotton-Silk (editable)',
+    colours: ['Maroon', 'Deep Plum'],
+    sizes: ['38', '40', '42', '44'],
+    category: 'shirts',
+    isSample: true,
+  },
+  {
+    id: 'shirt-04',
+    styleCode: 'RN-SH04',
+    name: 'Kovil Vizha Royal Dark Sattai',
+    description: 'Sample style: rich dark-toned traditional men’s shirt designed for poised ceremonial wear.',
+    images: [
+      images.shirts.karuppuRoyal,
+      images.shirts.collarDetail,
+      images.shirts.thuniDetail,
+    ],
+    colours: ['Dark Brown', 'Charcoal'],
+    sizes: ['38', '40', '42', '44'],
+    category: 'shirts',
+    isSample: true,
+  },
+];
